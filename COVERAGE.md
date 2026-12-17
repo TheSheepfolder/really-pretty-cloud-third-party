@@ -9,3 +9,7 @@ The FFmpeg source revision matches the version string. The builder snapshot come
 ## Limits
 
 The source index describes what is archived. It is not a verified, recursively complete bill of materials. Release engineering should still reconcile nested Rust crates, submodules, generated build inputs and libraries embedded in Python wheels (especially the curl-cffi binary and its native dependencies) against the actual upstream builds. Some upstream build steps rely on external repositories. Retain the exact corresponding sources and the notices required by each incorporated component. This collection does not itself establish compliance for every transitive component.
+
+## Additional source coverage
+
+The registry archives in sources/crates match all 576 unique checksummed packages in the upstream rav1e and librsvg Cargo.lock files, including optional and development inputs. The builder runs cargo update cc for rav1e. Verify the effective build lock against the upstream build before relying on it as an exact inventory. The curl-cffi 0.17.0 build script specifies curl-impersonate v2.3.1. Its source and all nine hash-verified inputs from CMakeLists.txt are included. See licences/Additional-notices.txt. This narrows the outstanding checks above. Confirm the actual prebuilt wheel contents, nested submodules and build-time substitutions with upstream before making a completeness claim.
