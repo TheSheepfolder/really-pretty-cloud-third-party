@@ -1,0 +1,12 @@
+ffmpeg version N-130073-g2a475454f8-20261216 Copyright (c) 2000-2026 the FFmpeg developers
+built with clang version 23.1.7 (https://github.com/llvm/llvm-project.git 6532c21545b74e8dbc62183785d397da73e2442e)
+configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=aarch64-w64-mingw32- --arch=aarch64 --cpu=armv8-a --target-os=mingw32 --enable-version3 --disable-debug --enable-shared --disable-static --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-lcms2 --enable-vulkan --enable-libdav1d --enable-librav1e --enable-librsvg --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --disable-liblcevc-dec --enable-libvorbis --enable-opencl --enable-libvmaf --enable-amf --disable-libaom --disable-avisynth --enable-chromaprint --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --disable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribb24 --enable-libaribcaption --enable-libass --enable-libbluray --enable-libcurl --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --disable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --disable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --disable-libopenmpt --disable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --disable-libuavs3d --disable-libdrm --enable-vaapi --enable-vapoursynth --disable-libvidstab --enable-libvvenc --disable-whisper --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --enable-libzimg --disable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs= --extra-ldflags=-pthread --extra-ldexeflags= --cc=aarch64-w64-mingw32-clang --cxx=aarch64-w64-mingw32-clang++ --ar=aarch64-w64-mingw32-llvm-ar --ranlib=aarch64-w64-mingw32-llvm-ranlib --nm=aarch64-w64-mingw32-nm --extra-version=20261216
+libavutil      61. 22.100 / 61. 22.100
+libavcodec     63. 31.100 / 63. 31.100
+libavformat    63. 21.102 / 63. 21.102
+libavdevice    63.  6.100 / 63.  6.100
+libavfilter    12. 13.100 / 12. 13.100
+libswscale     10.  6.100 / 10.  6.100
+libswresample   7.  7.100 /  7.  7.100
+
+Exiting with exit code 0

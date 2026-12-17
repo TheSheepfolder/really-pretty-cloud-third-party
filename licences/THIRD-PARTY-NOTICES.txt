@@ -1,0 +1,51 @@
+Really Pretty Cloud 1.0.3
+Third-party software and source access
+
+For this release, download the source archives, licence texts, configuration
+records and build recipes at no charge from
+
+https://github.com/TheSheepfolder/really-pretty-cloud-third-party/tree/v1.0.3
+
+Look in sources/ and build/. The sources.tsv index identifies each archive
+and its upstream revision or distribution URL. See README.md for build
+instructions. The same materials apply to Windows x64 and ARM64.
+
+Third-party rights
+
+Each third-party component remains subject to its own licence. Any terms
+applicable to Really Pretty Cloud exclude these components to the extent
+those terms would limit rights granted by their respective licences. This
+includes permitted copying, modification, redistribution, and reverse
+engineering for debugging modifications to LGPL-covered libraries. No
+additional restriction is placed on exercising those rights. Licence texts
+and applicable warranty disclaimers accompany this notice.
+
+Audio processing
+
+Really Pretty Cloud uses FFmpeg, FFprobe and shared libraries from FFmpeg,
+copyright (c) 2000–2026 the FFmpeg developers and other contributors.
+The Windows LGPL shared builds are N-130073-g2a475454f8-20261216 from
+BtbN / FFmpeg-Builds. We distribute the selected binaries unmodified.
+FFmpeg is used under GNU LGPL version 3. See LGPL-3.0.txt and GPL-3.0.txt.
+Third-party libraries retain their individual licences. See
+Dependency-notices.txt and the source trees for authorship and terms.
+https://ffmpeg.org/
+https://github.com/FFmpeg-Builds/FFmpeg-Builds
+
+Audio extraction
+
+The Windows distribution of yt-dlp 2026.12.12 includes code licensed
+under GNU GPL version 3 or later. We distribute the unmodified bundled
+program under GPL version 3 or later. The yt-dlp project source itself
+uses the Unlicense. See GPL-3.0.txt, yt-dlp-Unlicense.txt and
+yt-dlp-third-party.txt for the upstream notices, including Python and
+its dependencies. The original component notices also remain in the
+extractor directory.
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+
+Lettering
+
+Fredoka, copyright 2016 The Fredoka Project Authors. The title and buttons
+use rendered artwork. See Fredoka-OFL.txt for the SIL Open Font License 1.1.
+
+The named projects do not sponsor or endorse Really Pretty Cloud.
